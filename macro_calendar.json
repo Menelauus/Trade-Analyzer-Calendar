@@ -1,13 +1,13 @@
 {
   "metadata": {
     "version": "2.2.0",
-    "generated_at": "2026-12-07T01:30:11Z",
+    "generated_at": "2026-12-07T09:30:17Z",
     "coverage": "2024-01-01 to 2026-12-31",
     "display_timezone_intended": "Europe/Oslo (CET/CEST) - rendered by frontend",
     "timezone_policy": "All timestamps are UTC, computed from home-tz local release times via IANA zoneinfo. DST handled automatically.",
     "match_window_default_min": 20,
     "match_window_tentative_note": "Events with tentative_time=true (BOJ) use time_window_* bounds instead of a fixed +/-20min.",
-    "total_events": 5285,
+    "total_events": 5289,
     "counts_by_category": {
       "FOMC": 24,
       "ECB": 24,
@@ -112473,7 +112473,7 @@
       "event_type": "release",
       "unscheduled": true,
       "source": "rss",
-      "last_scraped": "2026-12-07T01:19:09Z"
+      "last_scraped": "2026-12-07T03:49:09Z"
     },
     {
       "id": "unscheduled-usd-f3da53a8d7de",
@@ -112495,7 +112495,7 @@
       "event_type": "release",
       "unscheduled": true,
       "source": "rss",
-      "last_scraped": "2026-12-07T01:19:09Z"
+      "last_scraped": "2026-12-07T04:49:09Z"
     },
     {
       "id": "mt5_318398",
@@ -112521,7 +112521,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_300243",
@@ -112547,7 +112547,7 @@
       "actual": null,
       "event_type": "holiday",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_278866",
@@ -112573,7 +112573,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "unscheduled-cad-c75fc2a66187",
@@ -112595,7 +112595,29 @@
       "event_type": "release",
       "unscheduled": true,
       "source": "rss",
-      "last_scraped": "2026-12-07T01:19:09Z"
+      "last_scraped": "2026-12-07T09:19:10Z"
+    },
+    {
+      "id": "unscheduled-usd-9378854e950e",
+      "event": "Daiwa: BOJ hike to 1.75% could come as soon as March, and markets are not ready",
+      "category": "Unscheduled News",
+      "currency": "USD",
+      "impact": "high",
+      "date_local": "2026-12-06",
+      "time_local": "23:13",
+      "tz_home": "America/New_York",
+      "timestamp_utc": 1796616809,
+      "datetime_utc": "2026-12-07T04:13:29Z",
+      "tentative_time": false,
+      "status": "actual",
+      "source_url": "https://investinglive.com/central-banks/daiwa-boj-hike-to-1-75-could-come-as-soon-as-march-and-markets-are-not-ready/",
+      "prior": null,
+      "forecast": null,
+      "actual": null,
+      "event_type": "release",
+      "unscheduled": true,
+      "source": "rss",
+      "last_scraped": "2026-12-07T09:19:10Z"
     },
     {
       "id": "mt5_316020",
@@ -112621,7 +112643,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_316022",
@@ -112647,7 +112669,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_316024",
@@ -112673,7 +112695,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_316026",
@@ -112699,7 +112721,29 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
+    },
+    {
+      "id": "unscheduled-usd-1ed434610ff4",
+      "event": "The central bank bonanza returns to town this week",
+      "category": "Unscheduled News",
+      "currency": "USD",
+      "impact": "high",
+      "date_local": "2026-12-07",
+      "time_local": "00:11",
+      "tz_home": "America/New_York",
+      "timestamp_utc": 1796620269,
+      "datetime_utc": "2026-12-07T05:11:09Z",
+      "tentative_time": false,
+      "status": "actual",
+      "source_url": "https://investinglive.com/central-banks/the-central-bank-bonanza-returns-to-town-this-week/",
+      "prior": null,
+      "forecast": null,
+      "actual": null,
+      "event_type": "release",
+      "unscheduled": true,
+      "source": "rss",
+      "last_scraped": "2026-12-07T09:19:10Z"
     },
     {
       "id": "mt5_321721",
@@ -112725,7 +112769,29 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
+    },
+    {
+      "id": "unscheduled-usd-8c744e5407e4",
+      "event": "FX option expiries for 7 December 10am New York cut",
+      "category": "Unscheduled News",
+      "currency": "USD",
+      "impact": "high",
+      "date_local": "2026-12-07",
+      "time_local": "01:40",
+      "tz_home": "America/New_York",
+      "timestamp_utc": 1796625614,
+      "datetime_utc": "2026-12-07T06:40:14Z",
+      "tentative_time": false,
+      "status": "actual",
+      "source_url": "https://investinglive.com/orders/fx-option-expiries-for-7-december-10am-new-york-cut/",
+      "prior": null,
+      "forecast": null,
+      "actual": null,
+      "event_type": "release",
+      "unscheduled": true,
+      "source": "rss",
+      "last_scraped": "2026-12-07T09:19:10Z"
     },
     {
       "id": "mt5_279543",
@@ -112751,7 +112817,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_279555",
@@ -112777,7 +112843,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_319679",
@@ -112803,7 +112869,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_319684",
@@ -112829,7 +112895,29 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
+    },
+    {
+      "id": "unscheduled-usd-03d1b54849d8",
+      "event": "What are the main events for today?",
+      "category": "Unscheduled News",
+      "currency": "USD",
+      "impact": "high",
+      "date_local": "2026-12-07",
+      "time_local": "02:34",
+      "tz_home": "America/New_York",
+      "timestamp_utc": 1796628852,
+      "datetime_utc": "2026-12-07T07:34:12Z",
+      "tentative_time": false,
+      "status": "actual",
+      "source_url": "https://investinglive.com/news/what-are-the-main-events-for-today-101/",
+      "prior": null,
+      "forecast": null,
+      "actual": null,
+      "event_type": "release",
+      "unscheduled": true,
+      "source": "rss",
+      "last_scraped": "2026-12-07T09:19:10Z"
     },
     {
       "id": "mt5_276449",
@@ -112855,7 +112943,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_280187",
@@ -112881,7 +112969,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_314098",
@@ -112907,7 +112995,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_314111",
@@ -112933,7 +113021,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_314153",
@@ -112959,7 +113047,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_280495",
@@ -112985,7 +113073,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_286751",
@@ -113011,7 +113099,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_286763",
@@ -113037,7 +113125,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_317101",
@@ -113063,7 +113151,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_317108",
@@ -113089,7 +113177,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_317115",
@@ -113115,7 +113203,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_280989",
@@ -113141,7 +113229,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_288954",
@@ -113167,7 +113255,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_288962",
@@ -113193,7 +113281,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_288970",
@@ -113219,7 +113307,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_288978",
@@ -113245,7 +113333,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_288986",
@@ -113271,7 +113359,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_288994",
@@ -113297,7 +113385,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_310498",
@@ -113323,7 +113411,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_310499",
@@ -113349,7 +113437,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_310500",
@@ -113375,7 +113463,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_300246",
@@ -113401,7 +113489,7 @@
       "actual": null,
       "event_type": "holiday",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_300277",
@@ -113427,7 +113515,7 @@
       "actual": null,
       "event_type": "holiday",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_319594",
@@ -113453,7 +113541,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_319597",
@@ -113479,7 +113567,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_319600",
@@ -113505,7 +113593,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_319603",
@@ -113531,7 +113619,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_319606",
@@ -113557,7 +113645,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_319609",
@@ -113583,7 +113671,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "rba-2026-12",
@@ -113630,7 +113718,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_258526",
@@ -113656,7 +113744,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_312900",
@@ -113682,7 +113770,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_312901",
@@ -113708,7 +113796,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_319651",
@@ -113734,7 +113822,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_319655",
@@ -113760,7 +113848,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_314441",
@@ -113786,7 +113874,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_314442",
@@ -113812,7 +113900,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_314443",
@@ -113838,7 +113926,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_280381",
@@ -113864,7 +113952,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_270166",
@@ -113890,7 +113978,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_270454",
@@ -113916,7 +114004,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_270466",
@@ -113942,7 +114030,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277730",
@@ -113968,7 +114056,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277738",
@@ -113994,7 +114082,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_278128",
@@ -114020,7 +114108,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_278142",
@@ -114046,7 +114134,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_278156",
@@ -114072,7 +114160,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_248271",
@@ -114098,7 +114186,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_286180",
@@ -114124,7 +114212,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_314162",
@@ -114150,7 +114238,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_280983",
@@ -114176,7 +114264,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_281028",
@@ -114202,7 +114290,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_281034",
@@ -114228,7 +114316,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_258554",
@@ -114254,7 +114342,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_282329",
@@ -114280,7 +114368,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_282341",
@@ -114306,7 +114394,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_282353",
@@ -114332,7 +114420,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_319612",
@@ -114358,7 +114446,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_319617",
@@ -114384,7 +114472,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_319642",
@@ -114410,7 +114498,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_319721",
@@ -114436,7 +114524,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_285838",
@@ -114462,7 +114550,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_285862",
@@ -114488,7 +114576,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_321897",
@@ -114514,7 +114602,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_265241",
@@ -114540,7 +114628,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_265249",
@@ -114566,7 +114654,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_270237",
@@ -114592,7 +114680,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_270490",
@@ -114618,7 +114706,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287289",
@@ -114644,7 +114732,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287300",
@@ -114670,7 +114758,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_322993",
@@ -114696,7 +114784,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_322994",
@@ -114722,7 +114810,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_322995",
@@ -114748,7 +114836,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_322996",
@@ -114774,7 +114862,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_322997",
@@ -114800,7 +114888,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_322998",
@@ -114826,7 +114914,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_322999",
@@ -114852,7 +114940,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_323000",
@@ -114878,7 +114966,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_323001",
@@ -114904,7 +114992,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_323002",
@@ -114930,7 +115018,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "fomc-2026-12",
@@ -114977,7 +115065,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_237371",
@@ -115003,7 +115091,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_237387",
@@ -115029,7 +115117,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_237395",
@@ -115055,7 +115143,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_280995",
@@ -115081,7 +115169,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_281001",
@@ -115107,7 +115195,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_292515",
@@ -115133,7 +115221,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_308877",
@@ -115159,7 +115247,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_308889",
@@ -115185,7 +115273,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_321722",
@@ -115211,7 +115299,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_321723",
@@ -115237,7 +115325,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_321724",
@@ -115263,7 +115351,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_321725",
@@ -115289,7 +115377,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_319692",
@@ -115315,7 +115403,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_319700",
@@ -115341,7 +115429,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_319708",
@@ -115367,7 +115455,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_319716",
@@ -115393,7 +115481,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_284160",
@@ -115419,7 +115507,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_284168",
@@ -115445,7 +115533,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_284161",
@@ -115471,7 +115559,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_284169",
@@ -115497,7 +115585,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_284177",
@@ -115523,7 +115611,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_285896",
@@ -115549,7 +115637,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_285919",
@@ -115575,7 +115663,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_285942",
@@ -115601,7 +115689,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "cpi-2026-12",
@@ -115669,7 +115757,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277506",
@@ -115695,7 +115783,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277518",
@@ -115721,7 +115809,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277530",
@@ -115747,7 +115835,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277542",
@@ -115773,7 +115861,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277554",
@@ -115799,7 +115887,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277750",
@@ -115825,7 +115913,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277786",
@@ -115851,7 +115939,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277798",
@@ -115877,7 +115965,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277810",
@@ -115903,7 +115991,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277822",
@@ -115929,7 +116017,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_323095",
@@ -115955,7 +116043,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_314125",
@@ -115981,7 +116069,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_314138",
@@ -116007,7 +116095,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_293062",
@@ -116033,7 +116121,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_314165",
@@ -116059,7 +116147,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_272956",
@@ -116085,7 +116173,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_321908",
@@ -116111,7 +116199,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_316886",
@@ -116137,7 +116225,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_316887",
@@ -116163,7 +116251,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_316888",
@@ -116189,7 +116277,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_316889",
@@ -116215,7 +116303,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_281471",
@@ -116241,7 +116329,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_281483",
@@ -116267,7 +116355,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_281635",
@@ -116293,7 +116381,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_282132",
@@ -116319,7 +116407,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_271231",
@@ -116345,7 +116433,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277970",
@@ -116371,7 +116459,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_324621",
@@ -116397,7 +116485,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_324622",
@@ -116423,7 +116511,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287801",
@@ -116449,7 +116537,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287848",
@@ -116475,7 +116563,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287895",
@@ -116501,7 +116589,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287942",
@@ -116527,7 +116615,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287989",
@@ -116553,7 +116641,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_288036",
@@ -116579,7 +116667,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_288083",
@@ -116605,7 +116693,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_288130",
@@ -116631,7 +116719,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_288177",
@@ -116657,7 +116745,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_288224",
@@ -116683,7 +116771,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_288271",
@@ -116709,7 +116797,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_288318",
@@ -116735,7 +116823,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287754",
@@ -116761,7 +116849,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287519",
@@ -116787,7 +116875,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287707",
@@ -116813,7 +116901,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287378",
@@ -116839,7 +116927,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287472",
@@ -116865,7 +116953,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287613",
@@ -116891,7 +116979,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_321909",
@@ -116917,7 +117005,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_280959",
@@ -116943,7 +117031,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_280962",
@@ -116969,7 +117057,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_280965",
@@ -116995,7 +117083,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_280968",
@@ -117021,7 +117109,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_280971",
@@ -117047,7 +117135,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_281010",
@@ -117073,7 +117161,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_281013",
@@ -117099,7 +117187,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_281016",
@@ -117125,7 +117213,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_281019",
@@ -117151,7 +117239,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_281022",
@@ -117177,7 +117265,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_289153",
@@ -117203,7 +117291,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_289177",
@@ -117229,7 +117317,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_289193",
@@ -117255,7 +117343,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277986",
@@ -117281,7 +117369,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277998",
@@ -117307,7 +117395,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_278010",
@@ -117333,7 +117421,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_278022",
@@ -117359,7 +117447,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_278253",
@@ -117385,7 +117473,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_278277",
@@ -117411,7 +117499,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_278289",
@@ -117437,7 +117525,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_278301",
@@ -117463,7 +117551,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_314099",
@@ -117489,7 +117577,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_314112",
@@ -117515,7 +117603,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_282364",
@@ -117541,7 +117629,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_282375",
@@ -117567,7 +117655,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_282410",
@@ -117593,7 +117681,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_282444",
@@ -117619,7 +117707,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_282455",
@@ -117645,7 +117733,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_289348",
@@ -117671,7 +117759,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_289358",
@@ -117697,7 +117785,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_319659",
@@ -117723,7 +117811,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_319663",
@@ -117749,7 +117837,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_270628",
@@ -117775,7 +117863,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_270634",
@@ -117801,7 +117889,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_282159",
@@ -117827,7 +117915,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_282182",
@@ -117853,7 +117941,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_282205",
@@ -117879,7 +117967,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_282228",
@@ -117905,7 +117993,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_316476",
@@ -117931,7 +118019,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_316480",
@@ -117957,7 +118045,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_316484",
@@ -117983,7 +118071,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_278445",
@@ -118009,7 +118097,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_280257",
@@ -118035,7 +118123,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277446",
@@ -118061,7 +118149,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277458",
@@ -118087,7 +118175,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277470",
@@ -118113,7 +118201,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277482",
@@ -118139,7 +118227,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_278265",
@@ -118165,7 +118253,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_261918",
@@ -118191,7 +118279,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_276712",
@@ -118217,7 +118305,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_276724",
@@ -118243,7 +118331,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_276736",
@@ -118269,7 +118357,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_276748",
@@ -118295,7 +118383,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_323729",
@@ -118321,7 +118409,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_284592",
@@ -118347,7 +118435,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_284604",
@@ -118373,7 +118461,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_284616",
@@ -118399,7 +118487,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_284628",
@@ -118425,7 +118513,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_316027",
@@ -118451,7 +118539,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_316028",
@@ -118477,7 +118565,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_293282",
@@ -118503,7 +118591,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_312991",
@@ -118529,7 +118617,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_281387",
@@ -118555,7 +118643,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_281411",
@@ -118581,7 +118669,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_281435",
@@ -118607,7 +118695,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_281459",
@@ -118633,7 +118721,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_281650",
@@ -118659,7 +118747,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_281662",
@@ -118685,7 +118773,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_324822",
@@ -118711,7 +118799,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_281495",
@@ -118737,7 +118825,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_281507",
@@ -118763,7 +118851,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_270286",
@@ -118789,7 +118877,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_270298",
@@ -118815,7 +118903,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_270310",
@@ -118841,7 +118929,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_270418",
@@ -118867,7 +118955,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_270478",
@@ -118893,7 +118981,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_284173",
@@ -118919,7 +119007,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_280471",
@@ -118945,7 +119033,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_280483",
@@ -118971,7 +119059,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_280507",
@@ -118997,7 +119085,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_280519",
@@ -119023,7 +119111,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_270250",
@@ -119049,7 +119137,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_270513",
@@ -119075,7 +119163,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_270537",
@@ -119101,7 +119189,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_290612",
@@ -119127,7 +119215,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_323638",
@@ -119153,7 +119241,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_323639",
@@ -119179,7 +119267,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_323640",
@@ -119205,7 +119293,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_323641",
@@ -119231,7 +119319,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_323642",
@@ -119257,7 +119345,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_323643",
@@ -119283,7 +119371,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_323644",
@@ -119309,7 +119397,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_323645",
@@ -119335,7 +119423,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_323646",
@@ -119361,7 +119449,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_323647",
@@ -119387,7 +119475,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_308878",
@@ -119413,7 +119501,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_308890",
@@ -119439,7 +119527,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_309532",
@@ -119465,7 +119553,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_309533",
@@ -119491,7 +119579,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_309534",
@@ -119517,7 +119605,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_309535",
@@ -119543,7 +119631,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_273159",
@@ -119569,7 +119657,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_273171",
@@ -119595,7 +119683,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_273183",
@@ -119621,7 +119709,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_316892",
@@ -119647,7 +119735,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_312996",
@@ -119673,7 +119761,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_313001",
@@ -119699,7 +119787,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_313006",
@@ -119725,7 +119813,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_285897",
@@ -119751,7 +119839,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_285920",
@@ -119777,7 +119865,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_285943",
@@ -119803,7 +119891,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "boe-2026-12",
@@ -119850,7 +119938,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_269639",
@@ -119876,7 +119964,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_269647",
@@ -119902,7 +119990,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_269655",
@@ -119928,7 +120016,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_269663",
@@ -119954,7 +120042,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "ecb-2026-12",
@@ -120001,7 +120089,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_204770",
@@ -120027,7 +120115,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_204786",
@@ -120053,7 +120141,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_204802",
@@ -120079,7 +120167,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "claims-2026-12-3",
@@ -120126,7 +120214,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_270214",
@@ -120152,7 +120240,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_270346",
@@ -120178,7 +120266,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_270358",
@@ -120204,7 +120292,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277566",
@@ -120230,7 +120318,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277578",
@@ -120256,7 +120344,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277590",
@@ -120282,7 +120370,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277602",
@@ -120308,7 +120396,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_277762",
@@ -120334,7 +120422,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287218",
@@ -120360,7 +120448,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287230",
@@ -120386,7 +120474,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287242",
@@ -120412,7 +120500,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287254",
@@ -120438,7 +120526,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287266",
@@ -120464,7 +120552,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287278",
@@ -120490,7 +120578,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_278168",
@@ -120516,7 +120604,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_278180",
@@ -120542,7 +120630,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_278201",
@@ -120568,7 +120656,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_278213",
@@ -120594,7 +120682,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_278225",
@@ -120620,7 +120708,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_278237",
@@ -120646,7 +120734,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_204738",
@@ -120672,7 +120760,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287311",
@@ -120698,7 +120786,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287322",
@@ -120724,7 +120812,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287333",
@@ -120750,7 +120838,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_323743",
@@ -120776,7 +120864,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_272130",
@@ -120802,7 +120890,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_272142",
@@ -120828,7 +120916,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_314126",
@@ -120854,7 +120942,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_314139",
@@ -120880,7 +120968,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_284981",
@@ -120906,7 +120994,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_284993",
@@ -120932,7 +121020,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_285005",
@@ -120958,7 +121046,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_285053",
@@ -120984,7 +121072,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_280447",
@@ -121010,7 +121098,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_280459",
@@ -121036,7 +121124,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_294772",
@@ -121062,7 +121150,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_264430",
@@ -121088,7 +121176,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_264442",
@@ -121114,7 +121202,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "boj-2026-12",
@@ -121163,7 +121251,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_308955",
@@ -121189,7 +121277,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_319667",
@@ -121215,7 +121303,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_319671",
@@ -121241,7 +121329,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_324799",
@@ -121267,7 +121355,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_324801",
@@ -121293,7 +121381,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_324803",
@@ -121319,7 +121407,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_324805",
@@ -121345,7 +121433,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_316891",
@@ -121371,7 +121459,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_278420",
@@ -121397,7 +121485,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_278432",
@@ -121423,7 +121511,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_281527",
@@ -121449,7 +121537,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_281538",
@@ -121475,7 +121563,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287175",
@@ -121501,7 +121589,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_278034",
@@ -121527,7 +121615,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_278046",
@@ -121553,7 +121641,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_268720",
@@ -121579,7 +121667,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_268744",
@@ -121605,7 +121693,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_268768",
@@ -121631,7 +121719,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_268792",
@@ -121657,7 +121745,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_268816",
@@ -121683,7 +121771,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_284698",
@@ -121709,7 +121797,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287802",
@@ -121735,7 +121823,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287849",
@@ -121761,7 +121849,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287896",
@@ -121787,7 +121875,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287943",
@@ -121813,7 +121901,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287990",
@@ -121839,7 +121927,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_288037",
@@ -121865,7 +121953,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_288084",
@@ -121891,7 +121979,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_288131",
@@ -121917,7 +122005,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_288178",
@@ -121943,7 +122031,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_288225",
@@ -121969,7 +122057,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_288272",
@@ -121995,7 +122083,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_288319",
@@ -122021,7 +122109,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287755",
@@ -122047,7 +122135,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287520",
@@ -122073,7 +122161,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287708",
@@ -122099,7 +122187,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287379",
@@ -122125,7 +122213,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287473",
@@ -122151,7 +122239,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_287614",
@@ -122177,7 +122265,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "mt5_282133",
@@ -122203,7 +122291,7 @@
       "actual": null,
       "event_type": "release",
       "source": "mt5_calendar",
-      "last_scraped": "2026-12-07T01:30:11Z"
+      "last_scraped": "2026-12-07T09:30:17Z"
     },
     {
       "id": "claims-2026-12-4",
