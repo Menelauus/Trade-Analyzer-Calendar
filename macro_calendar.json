@@ -7,7 +7,7 @@
     "timezone_policy": "All timestamps are UTC, computed from home-tz local release times via IANA zoneinfo. DST handled automatically.",
     "match_window_default_min": 20,
     "match_window_tentative_note": "Events with tentative_time=true (BOJ) use time_window_* bounds instead of a fixed +/-20min.",
-    "total_events": 5903,
+    "total_events": 5906,
     "counts_by_category": {
       "FOMC": 24,
       "ECB": 24,
@@ -130240,7 +130240,7 @@
       "event_type": "release",
       "unscheduled": true,
       "source": "rss",
-      "last_scraped": "2026-12-29T19:19:08Z"
+      "last_scraped": "2026-12-29T21:49:09Z"
     },
     {
       "id": "unscheduled-usd-e62694f40aa2",
@@ -130262,7 +130262,7 @@
       "event_type": "release",
       "unscheduled": true,
       "source": "rss",
-      "last_scraped": "2026-12-29T19:19:08Z"
+      "last_scraped": "2026-12-29T20:49:10Z"
     },
     {
       "id": "unscheduled-usd-692aab802817",
@@ -130284,7 +130284,7 @@
       "event_type": "release",
       "unscheduled": true,
       "source": "rss",
-      "last_scraped": "2026-12-29T19:19:08Z"
+      "last_scraped": "2026-12-29T22:49:09Z"
     },
     {
       "id": "mt5_325941",
@@ -130358,7 +130358,7 @@
       "event_type": "release",
       "unscheduled": true,
       "source": "rss",
-      "last_scraped": "2026-12-29T19:19:08Z"
+      "last_scraped": "2026-12-29T22:49:09Z"
     },
     {
       "id": "unscheduled-usd-a8edfbaa109a",
@@ -130380,7 +130380,7 @@
       "event_type": "release",
       "unscheduled": true,
       "source": "rss",
-      "last_scraped": "2026-12-29T19:19:08Z"
+      "last_scraped": "2026-12-29T22:49:09Z"
     },
     {
       "id": "mt5_266624",
@@ -137526,6 +137526,72 @@
       "event_type": "release",
       "source": "mt5_calendar",
       "last_scraped": "2026-12-29T19:30:14Z"
+    },
+    {
+      "id": "unscheduled-usd-2cfd79a29e41",
+      "event": "Oil  falls for the fourth day as a confounding year winds down",
+      "category": "Unscheduled News",
+      "currency": "USD",
+      "impact": "high",
+      "date_local": "2026-12-29",
+      "time_local": "14:46",
+      "tz_home": "America/New_York",
+      "timestamp_utc": 1798573616,
+      "datetime_utc": "2026-12-29T19:46:56Z",
+      "tentative_time": false,
+      "status": "actual",
+      "source_url": "https://investinglive.com/commodities/oil-falls-for-the-fourth-day-as-a-confounding-year-winds-down/",
+      "prior": null,
+      "forecast": null,
+      "actual": null,
+      "event_type": "release",
+      "unscheduled": true,
+      "source": "rss",
+      "last_scraped": "2026-12-29T22:49:09Z"
+    },
+    {
+      "id": "unscheduled-usd-637003b945c4",
+      "event": "Trump weighs return to major Iran combat, but oil slips below $90",
+      "category": "Unscheduled News",
+      "currency": "USD",
+      "impact": "high",
+      "date_local": "2026-12-29",
+      "time_local": "16:45",
+      "tz_home": "America/New_York",
+      "timestamp_utc": 1798580729,
+      "datetime_utc": "2026-12-29T21:45:29Z",
+      "tentative_time": false,
+      "status": "actual",
+      "source_url": "https://investinglive.com/commodities/trump-weighs-return-to-major-iran-combat-but-oil-slips-below-90/",
+      "prior": null,
+      "forecast": null,
+      "actual": null,
+      "event_type": "release",
+      "unscheduled": true,
+      "source": "rss",
+      "last_scraped": "2026-12-29T22:49:09Z"
+    },
+    {
+      "id": "unscheduled-usd-7f81bad390fd",
+      "event": "investingLive Americas FX news wrap 29 Dec: It’s a Wrap: US stocks slip as the 10-year yield extends above 5%. Gold and Bitcoin tumble",
+      "category": "Unscheduled News",
+      "currency": "USD",
+      "impact": "high",
+      "date_local": "2026-12-29",
+      "time_local": "16:11",
+      "tz_home": "America/New_York",
+      "timestamp_utc": 1798578666,
+      "datetime_utc": "2026-12-29T21:11:06Z",
+      "tentative_time": false,
+      "status": "actual",
+      "source_url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/",
+      "prior": null,
+      "forecast": null,
+      "actual": null,
+      "event_type": "release",
+      "unscheduled": true,
+      "source": "rss",
+      "last_scraped": "2026-12-29T22:49:09Z"
     }
   ]
 }
